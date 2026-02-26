@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+*.user
+.vscode/
+
+# Compilación
+cmake-build-debug/
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Archivos objeto
+*.o
+*.exe
+*.out
+
+# Sistema
+.DS_Store
+Thumbs.db
